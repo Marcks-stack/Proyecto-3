@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Ejemplo</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+
+<button class="btn-hamburger" id="hamburger">&#9776;</button>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="./img/logo.png" alt="Logo de la tienda">
+    </div>
+    <div class="spacer">
+    <h1>Libreria Marcos Espinoza</h1>
+    </div>
+    <nav class="hover">
+      <a href="#main">Inicio</a>
+      <a href="#products">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <script>
+  document.querySelectorAll('button, .product-card').forEach(el => {
+    el.addEventListener('touchstart', () => {
+      el.classList.add('touch-hover');
+      setTimeout(() => el.classList.remove('touch-hover'), 300);
+    });
+  });
+</script>
+
+  </header>
+
+  <!-- Main -->
+  <main id="main">
+    <h2>Bienvenido a libreria Marcos Espinoza</h2>
+    <p>Ofrecemos una variada gama de productos para la oficina y el hogar que harán tu día más alegre.
+    Regístrate con tu correo para recibir nuestras ofertas exclusivas.</p>
+    
+    <form>
+      <input type="email" placeholder="Ingresa tu correo" required>
+      <button type="submit">Suscribirme</button>
+    </form>
+    
+    <!-- Products -->
+    <section id="products">
+      <h2>Nuestros Productos</h2>
+      <div class="product-grid">
+        <div class="product">
+          <img src="./img/images-3.jpeg" alt="Producto 1">
+          <h3>Productos de escritorios</h3>
+          <p>$5.990</p>
+        </div>
+        <div class="product">
+          <img src="./img/480.webp" alt="Producto 2">
+          <h3>Cuaderno Colorful</h3>
+          <p>$3.490</p>
+        </div>
+        <div class="product">
+          <img src="./img/images-2.jpeg" alt="Producto 3">
+          <h3>Bolígrafo Multicolor</h3>
+          <p>$1.990</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contacto">
+    <p>&copy; 2025 libreria Marcos Espinoza - Todos los derechos reservados.</p>
+    <div class="social">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+    </div>
+  </footer>
+  <script>
+  // Aplica efecto "hover" táctil en móviles
+  const elementos = document.querySelectorAll("button, .product, footer .social a");
+
+  elementos.forEach(el => {
+    el.addEventListener("touchstart", () => el.classList.add("touch-hover"));
+    el.addEventListener("touchend", () => {
+      setTimeout(() => el.classList.remove("touch-hover"), 300);
+    });
+  });
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f6f8fb;
+  color: #333;
+}
+
+
+header {
+  background: linear-gradient(90deg, #8EC5FC, #E0C3FC);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.logo {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.logo img {
+  width: 150px;
+  height: 150px;
+}
+
+.spacer {
+  display: flex;
+  height: 2px;
+  background: #E0C3FC;
+  width: 100%;
+}
+
+
+nav {
+  display: flex;                
+  align-items: flex-end;  
+  justify-content: space-between;        
+  gap: 30px;                    
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a.touch-hover {
+  color: #6A1B9A;
+  transform: scale(1.08);
+  
+}
+
+
+
+.btn-hamburger {
+  background-color: transparent;
+  color: #333;
+  font-size: 1rem;
+  display: none;
+}
+
+
+main {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+main h2 {
+  color: #4A148C;
+  margin-bottom: 15px;
+}
+
+main p {
+  max-width: 600px;
+  margin: 0 auto 20px;
+  font-style: italic;
+  color: #6f4343;
+  font-size: 15px;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input[type="email"] {
+  padding: 10px;
+  width: 250px;
+  border: 2px solid #E0C3FC;
+  border-radius: 8px;
+}
+
+
+#products {
+  background-color: #f0ecf9;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.product {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.product img {
+  width: 50%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.product h3 {
+  color: #6A1B9A;
+}
+
+.product:hover,
+.product.touch-hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+footer {
+  background: #4A148C;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+footer .social a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+footer .social a:hover,
+footer .social a.touch-hover {
+  text-decoration: underline;
+  color: #E0C3FC;
+}
+
+
+@media screen and (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  main, #products {
+    padding: 30px 10px;
+  }
+
+  .product-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-hamburger {
+    display: block;
+  }
+}
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+}
